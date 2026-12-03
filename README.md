@@ -22,3 +22,7 @@ Os links de TI e Recepção são os endereços fornecidos. O portal controla que
 
 Dê dois cliques em `Iniciar Atmosfera.bat`. Na primeira execução, informe o login e uma senha de pelo menos 12 caracteres para o administrador; a senha aparece enquanto é digitada. Mantenha a janela aberta enquanto usa o portal. É necessário instalar o Node.js 24 LTS ou superior. O banco fica na pasta `data` deste computador: mantenha uma cópia de segurança e não compartilhe essa pasta publicamente. Para acesso por outras pessoas e dispositivos de forma contínua e segura, configure a hospedagem descrita acima.
 
+
+### Acesso administrativo, aparência e ajuda
+
+O botão **Administração** fica no cabeçalho desde a página inicial. Entre com a conta de administrador criada na primeira execução para criar usuários e definir seus setores. Usuários comuns não podem entrar na administração. O botão **Preto e branco** alterna a aparência e guarda a preferência no navegador. Em **Ajuda**, escolha **Iniciar guia interativo** para conhecer os principais controles com destaques na tela.

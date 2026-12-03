@@ -3,3 +3,27 @@
 @media(max-width:600px){.header-inner{height:auto;min-height:75px;flex-wrap:wrap;gap:4px;padding-top:12px;padding-bottom:12px}nav{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}}
 
 .back{display:block}
+
+/* Preferência visual local e guia de primeiros passos. */
+body.monochrome > header,body.monochrome > main,body.monochrome > footer,body.monochrome > dialog,body.monochrome > .tour-panel{filter:grayscale(1)}
+.help-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.help-actions .primary{margin-top:0}
+.tour-highlight{position:fixed;z-index:1000;border:3px solid #59dcc2;border-radius:13px;box-shadow:0 0 0 9999px #052331b8;pointer-events:none;transition:top .18s,left .18s,width .18s,height .18s}
+.tour-panel{position:fixed;z-index:1001;bottom:16px;right:16px;width:min(440px,calc(100vw - 32px));max-height:45vh;overflow:auto;background:#fff;color:#17384a;border-radius:18px;padding:22px;box-shadow:0 12px 45px #071d2b55}.tour-panel h2{font-size:1.3rem;margin:8px 0}.tour-panel p{line-height:1.5;color:#486571;margin:0}.tour-top,.tour-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}.tour-actions{margin-top:16px}.tour-panel .close{font-size:1.6rem}
+@media(max-width:600px){nav{gap:2px}.nav-button{font-size:.78rem;padding:8px 7px}.tour-panel{bottom:8px;right:8px;width:calc(100vw - 16px);padding:16px}.tour-panel h2{font-size:1.15rem}.tour-panel p{font-size:.9rem}}
+body.monochrome{background:#111;color:#f2f2f2}
+body.monochrome header,body.monochrome .box,body.monochrome .card,body.monochrome dialog,body.monochrome .tour-panel{background:#202020;color:#f5f5f5;border-color:#555}
+body.monochrome .brand,body.monochrome .nav-button,body.monochrome .text-button,body.monochrome .section-head h2,body.monochrome .page-title,body.monochrome .form-row label,body.monochrome legend,body.monochrome footer strong,body.monochrome .close{color:#f5f5f5}
+body.monochrome .brand img{filter:grayscale(1) brightness(0) invert(1)}
+body.monochrome .hero{background:#080808}
+body.monochrome .hero h1 em,body.monochrome .hero .eyebrow,body.monochrome .eyebrow,body.monochrome .card .go{color:#eee}
+body.monochrome .hero p,body.monochrome .muted,body.monochrome .section-head p,body.monochrome .card small,body.monochrome .tour-panel p,body.monochrome .help-item p,body.monochrome footer,body.monochrome .user-row small{color:#ddd}
+body.monochrome .search,body.monochrome .form-row input,body.monochrome .form-row select{background-color:#303030;color:#fff;border-color:#777}
+body.monochrome .search::placeholder{color:#ddd}
+body.monochrome .icon,body.monochrome .banner,body.monochrome .empty,body.monochrome .secondary,body.monochrome .pill{background:#363636;color:#fff;border-color:#777}
+body.monochrome .banner p{color:#ddd}
+body.monochrome .primary{background:#f5f5f5;color:#111}
+body.monochrome .primary:hover{background:#ccc}
+body.monochrome .nav-button:hover,body.monochrome .text-button:hover{background:#444}
+body.monochrome .tour-highlight{border-color:#fff;box-shadow:0 0 0 9999px #000b}
+body.monochrome .error,body.monochrome .success{background:#3b3b3b;color:#fff;border:1px solid #aaa}
+.skip{top:-100px}.skip:focus{top:0}.section-head .skip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;white-space:nowrap}
