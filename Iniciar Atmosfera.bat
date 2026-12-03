@@ -33,9 +33,10 @@ if not exist "data\atmosfera.db" (
   )
 )
 echo.
-echo Iniciando o Atmosfera Medradius em http://localhost:3000
+echo Iniciando o Atmosfera Medradius...
  echo Mantenha esta janela aberta enquanto estiver usando o programa.
-start "" "http://localhost:3000"
+set "PORT=0"
+set "OPEN_BROWSER=1"
 node server.js
  echo.
 echo O servidor foi encerrado.
@@ -45,4 +46,5 @@ exit /b
 echo Login e senha sao obrigatorios. Execute o arquivo novamente.
 pause
 exit /b 1
+
 

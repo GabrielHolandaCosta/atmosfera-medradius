@@ -1,4 +1,5 @@
 import http from 'node:http';
+import { spawn } from 'node:child_process';
 import { DatabaseSync } from 'node:sqlite';
 import { randomBytes, scryptSync, timingSafeEqual, createHash } from 'node:crypto';
 import { mkdirSync, readFileSync } from 'node:fs';
@@ -33,5 +34,15 @@ const server=http.createServer(async(req,res)=>{try{
  const match=url.pathname.match(/^\/api\/users\/(\d+)$/);if(match&&user.role==='admin'&&req.method==='PUT'){const id=Number(match[1]),b=await body(req),old=db.prepare('SELECT * FROM users WHERE id=?').get(id);if(!old)return send(res,404,{error:'Usuário não encontrado.'});const role=b.role==='admin'?'admin':'user',active=b.active?1:0; if(old.role==='admin'&&old.active&&(!active||role!=='admin')&&db.prepare("SELECT COUNT(*) AS n FROM users WHERE role='admin' AND active=1").get().n<=1)return send(res,400,{error:'Mantenha ao menos um administrador ativo.'});const name=String(b.name||'').trim();if(!name||name.length>100)return send(res,400,{error:'Informe um nome válido.'});const allowed=Array.isArray(b.sectors)?b.sectors.filter(s=>sectors.includes(s)):[];if(b.password&&(String(b.password).length<12||String(b.password).length>200))return send(res,400,{error:'A senha deve ter entre 12 e 200 caracteres.'});db.prepare('UPDATE users SET name=?,role=?,active=?,sectors=?,password=? WHERE id=?').run(name,role,active,JSON.stringify(allowed),b.password?hash(String(b.password)):old.password,id);if(!active||b.password||role!==old.role||JSON.stringify(allowed)!==old.sectors)db.prepare('DELETE FROM sessions WHERE user_id=?').run(id);return send(res,200,{ok:true})}
  return send(res,404,{error:'Não encontrado.'});
  }catch(e){console.error(e);return send(res,500,{error:'Não foi possível concluir a operação.'})}});
-server.listen(process.env.PORT||3000,'0.0.0.0',()=>console.log(`Atmosfera em http://localhost:${process.env.PORT||3000}`));
+server.on('error', error => { console.error(error.code === 'EADDRINUSE' ? 'Esta porta já está em uso. Escolha outra porta ou use o inicializador do Windows.' : `Não foi possível iniciar o servidor: ${error.message}`); process.exitCode = 1; });
+server.listen(Number(process.env.PORT ?? 3000), '0.0.0.0', () => {
+ const url = `http://localhost:${server.address().port}`;
+ console.log(`Atmosfera em ${url}`);
+ if (process.env.OPEN_BROWSER === '1' && process.platform === 'win32') {
+  const browser = spawn('rundll32.exe', ['url.dll,FileProtocolHandler', url], { detached: true, stdio: 'ignore' });
+  browser.on('error', () => console.log('Abra o endereço acima no navegador.'));
+  browser.unref();
+ }
+});
+
 
