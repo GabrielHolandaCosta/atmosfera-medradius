@@ -30,3 +30,14 @@ body.dark .error{background:#533333;color:#ffe4df}body.dark .success{background:
 .back:hover{background:transparent}
 /* Centraliza a mensagem de ajuda abaixo do formulário. */
 .auth-screen .box>p:last-child{text-align:center}
+/* Lista de permissões: controles compactos, legíveis e sem rolagem horizontal. */
+.chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:300px;overflow-x:hidden;overflow-y:auto;padding:10px;background:#f7faf9;border-color:#dce9e6}
+.chips label{min-width:0;display:flex;align-items:flex-start;gap:10px;padding:10px 11px;border:1px solid #e2ecea;border-radius:10px;background:#fff;color:#345565;line-height:1.35;font-size:.875rem;font-weight:600;cursor:pointer;overflow-wrap:anywhere;transition:border-color .2s,background .2s}
+.chips label:hover{border-color:#7ac7bb;background:#f1faf7}
+.chips label:has(input:checked){border-color:#159685;background:#e8f7f2;color:#075f56}
+.chips input[type=checkbox]{appearance:auto;flex:0 0 auto;width:17px;height:17px;min-width:17px;margin:1px 0 0;padding:0;accent-color:#078b7b}
+body.dark .chips{background:#102933;border-color:#355866}
+body.dark .chips label{background:#1b3945;border-color:#355663;color:#e0eeef}
+body.dark .chips label:hover{background:#244853;border-color:#68b8ae}
+body.dark .chips label:has(input:checked){background:#194e4a;border-color:#6ad4bd;color:#e8fffa}
+@media(max-width:380px){.chips{grid-template-columns:1fr;max-height:280px}}
