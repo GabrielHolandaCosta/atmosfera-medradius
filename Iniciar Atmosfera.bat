@@ -23,19 +23,13 @@ if errorlevel 1 (
 )
 if not exist "data\atmosfera.db" (
   echo Primeiro acesso: vamos criar o administrador do portal.
-  echo O login deve ser individual e a senha precisa ter pelo menos 12 caracteres.
+  echo O login deve ser individual e a senha nao pode ficar em branco.
   echo A senha sera exibida enquanto voce digita. Evite que outras pessoas a vejam.
   echo.
   set /p "ADMIN_USERNAME=Login do administrador: "
   set /p "ADMIN_PASSWORD=Senha do administrador: "
   if not defined ADMIN_USERNAME goto :missing
   if not defined ADMIN_PASSWORD goto :missing
-  node -e "process.exit(Number((process.env.ADMIN_PASSWORD || '').length < 12))"
-  if errorlevel 1 (
-    echo A senha deve ter pelo menos 12 caracteres. Execute o arquivo novamente.
-    pause
-    exit /b 1
-  )
 )
 echo.
 echo Iniciando o Atmosfera Medradius...

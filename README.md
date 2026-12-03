@@ -6,7 +6,7 @@ Portal interno de setores, com contas individuais e permissões administradas no
 
 Requer Node.js 22.13 ou superior com `node:sqlite`. Em Node 22, pode ser necessário iniciar com `node --experimental-sqlite server.js`. Recomendamos Node 24 LTS ou posterior.
 
-Defina as variáveis de ambiente `ADMIN_USERNAME` e `ADMIN_PASSWORD` (no mínimo 12 caracteres) antes da primeira execução; opcionalmente defina `ADMIN_NAME`. Execute `npm start` e acesse http://localhost:3000. O primeiro administrador só é criado quando o banco está vazio. Depois, remova a senha inicial das variáveis e use a área Administração para criar usuários, ativar contas, escolher setores e redefinir senhas. O administrador entra por qualquer setor e acessa Administração no cabeçalho.
+Defina as variáveis de ambiente `ADMIN_USERNAME` e `ADMIN_PASSWORD` antes da primeira execução; opcionalmente defina `ADMIN_NAME`. Execute `npm start` e acesse http://localhost:3000. O primeiro administrador só é criado quando o banco está vazio. Depois, remova a senha inicial das variáveis e use a área Administração para criar usuários, ativar contas, escolher setores e redefinir senhas. O administrador entra por qualquer setor e acessa Administração no cabeçalho.
 
 ## Hospedagem
 
@@ -20,7 +20,7 @@ Os links de TI e Recepção são os endereços fornecidos. O portal controla que
 
 ### Iniciar no Windows
 
-Dê dois cliques em `Iniciar Atmosfera.bat`. Na primeira execução, informe o login e uma senha de pelo menos 12 caracteres para o administrador; a senha aparece enquanto é digitada. Mantenha a janela aberta enquanto usa o portal. É necessário instalar o Node.js 24 LTS ou superior. O banco fica na pasta `data` deste computador: mantenha uma cópia de segurança e não compartilhe essa pasta publicamente. Para acesso por outras pessoas e dispositivos de forma contínua e segura, configure a hospedagem descrita acima.
+Dê dois cliques em `Iniciar Atmosfera.bat`. Na primeira execução, informe o login e uma senha para o administrador; a senha aparece enquanto é digitada. Mantenha a janela aberta enquanto usa o portal. É necessário instalar o Node.js 24 LTS ou superior. O banco fica na pasta `data` deste computador: mantenha uma cópia de segurança e não compartilhe essa pasta publicamente. Para acesso por outras pessoas e dispositivos de forma contínua e segura, configure a hospedagem descrita acima.
 
 
 ### Acesso administrativo, aparência e ajuda
