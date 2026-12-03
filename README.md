@@ -10,7 +10,7 @@ Defina as variáveis de ambiente `ADMIN_USERNAME` e `ADMIN_PASSWORD` (no mínimo
 
 ## Hospedagem
 
-Este projeto precisa de um serviço Node com armazenamento persistente; GitHub Pages e hospedagem estática não executam a autenticação. Configure `NODE_ENV=production`, `PORT` (se necessário) e `DATA_DIR` apontando para um volume persistente privado, com backup. O SQLite e os cookies de sessão devem estar atrás de HTTPS. Use uma única instância: a limitação de tentativas é local ao processo e SQLite não é um banco distribuído. Configure proxy/rede adequados e proteção adicional contra ataques antes de uso em produção. Não publique o diretório de dados, segredos ou banco.
+Este projeto precisa de um serviço Node com armazenamento persistente; GitHub Pages e hospedagem estática não executam a autenticação. Configure `NODE_ENV=production`, `HOST=0.0.0.0`, `PORT` (se necessário) e `DATA_DIR` apontando para um volume persistente privado, com backup. O SQLite e os cookies de sessão devem estar atrás de HTTPS. Use uma única instância: a limitação de tentativas é local ao processo e SQLite não é um banco distribuído. Configure proxy/rede adequados e proteção adicional contra ataques antes de uso em produção. Não publique o diretório de dados, segredos ou banco.
 
 Os links de TI e Recepção são os endereços fornecidos. O portal controla quem visualiza seus links; ele não substitui autenticação nem bloqueia o acesso direto aos sistemas externos. Configure permissões em cada sistema separadamente. Outros setores exibem uma mensagem de espaço em preparação. Os links e setores ficam em `server.js` para manutenção pela TI.
 
@@ -21,3 +21,4 @@ Os links de TI e Recepção são os endereços fornecidos. O portal controla que
 ### Iniciar no Windows
 
 Dê dois cliques em `Iniciar Atmosfera.bat`. Na primeira execução, informe o login e uma senha de pelo menos 12 caracteres para o administrador; a senha aparece enquanto é digitada. Mantenha a janela aberta enquanto usa o portal. É necessário instalar o Node.js 24 LTS ou superior. O banco fica na pasta `data` deste computador: mantenha uma cópia de segurança e não compartilhe essa pasta publicamente. Para acesso por outras pessoas e dispositivos de forma contínua e segura, configure a hospedagem descrita acima.
+

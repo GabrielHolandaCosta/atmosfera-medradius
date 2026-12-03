@@ -2,6 +2,11 @@
 setlocal
 cd /d "%~dp0"
 title Atmosfera Medradius
+set "DATA_DIR=%~dp0data"
+set "HOST=127.0.0.1"
+set "NODE_ENV=development"
+set "ADMIN_USERNAME="
+set "ADMIN_PASSWORD="
 where node >nul 2>&1
 if errorlevel 1 (
   echo Node.js nao encontrado. Instale o Node.js 24 LTS ou superior e execute novamente.
@@ -36,7 +41,7 @@ echo.
 echo Iniciando o Atmosfera Medradius...
  echo Mantenha esta janela aberta enquanto estiver usando o programa.
 set "PORT=0"
-set "OPEN_BROWSER=1"
+if not defined ATMOSFERA_NO_BROWSER set "OPEN_BROWSER=1"
 node server.js
  echo.
 echo O servidor foi encerrado.
@@ -46,5 +51,7 @@ exit /b
 echo Login e senha sao obrigatorios. Execute o arquivo novamente.
 pause
 exit /b 1
+
+
 
 

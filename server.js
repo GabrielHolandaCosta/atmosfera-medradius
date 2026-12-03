@@ -35,14 +35,18 @@ const server=http.createServer(async(req,res)=>{try{
  return send(res,404,{error:'Não encontrado.'});
  }catch(e){console.error(e);return send(res,500,{error:'Não foi possível concluir a operação.'})}});
 server.on('error', error => { console.error(error.code === 'EADDRINUSE' ? 'Esta porta já está em uso. Escolha outra porta ou use o inicializador do Windows.' : `Não foi possível iniciar o servidor: ${error.message}`); process.exitCode = 1; });
-server.listen(Number(process.env.PORT ?? 3000), '0.0.0.0', () => {
+server.listen(Number(process.env.PORT ?? 3000), process.env.HOST || '127.0.0.1', () => {
  const url = `http://localhost:${server.address().port}`;
  console.log(`Atmosfera em ${url}`);
+ if (process.env.ATMOSFERA_TEST === '1') console.log(`Processo de teste: ${process.pid}`);
  if (process.env.OPEN_BROWSER === '1' && process.platform === 'win32') {
   const browser = spawn('rundll32.exe', ['url.dll,FileProtocolHandler', url], { detached: true, stdio: 'ignore' });
   browser.on('error', () => console.log('Abra o endereço acima no navegador.'));
   browser.unref();
  }
 });
+
+
+
 
 
