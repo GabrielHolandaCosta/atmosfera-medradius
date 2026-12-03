@@ -17,3 +17,7 @@ Os links de TI e Recepção são os endereços fornecidos. O portal controla que
 ## Verificação
 
 `npm test` executa testes de autenticação, autorização, administração e sessão usando um banco temporário. A preferência do sistema por movimento reduzido é respeitada; o portal oferece navegação por teclado e central de ajuda.
+
+### Iniciar no Windows
+
+Dê dois cliques em `Iniciar Atmosfera.bat`. Na primeira execução, informe o login e uma senha de pelo menos 12 caracteres para o administrador; a senha aparece enquanto é digitada. Mantenha a janela aberta enquanto usa o portal. É necessário instalar o Node.js 24 LTS ou superior. O banco fica na pasta `data` deste computador: mantenha uma cópia de segurança e não compartilhe essa pasta publicamente. Para acesso por outras pessoas e dispositivos de forma contínua e segura, configure a hospedagem descrita acima.
