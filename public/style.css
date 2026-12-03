@@ -28,3 +28,5 @@ body.dark .error{background:#533333;color:#ffe4df}body.dark .success{background:
 /* O botão de retorno ocupa somente o espaço do texto, inclusive no formulário centralizado. */
 .auth-screen .back{align-self:flex-start;width:auto}
 .back:hover{background:transparent}
+/* Centraliza a mensagem de ajuda abaixo do formulário. */
+.auth-screen .box>p:last-child{text-align:center}
