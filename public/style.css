@@ -25,3 +25,6 @@ body.dark .error{background:#533333;color:#ffe4df}body.dark .success{background:
 /* Centraliza o formulário na área visível e reduz espaçamentos em telas baixas. */
 @media(min-width:601px){.auth-screen{min-height:calc(100dvh - 88px);display:flex;flex-direction:column;justify-content:center}}
 @media(min-width:601px) and (max-height:750px){.auth-screen{padding-top:14px;padding-bottom:14px}.auth-screen .back{margin-bottom:10px}.auth-screen .box{padding:19px 26px}.auth-screen .page-title{font-size:1.6rem;margin:6px 0}.auth-screen .form-row{margin:10px 0;gap:5px}.auth-screen .form-row input{padding:9px 12px}.auth-screen .primary{padding:10px 18px}.auth-screen .box>p:last-child{margin-top:10px!important}.auth-screen #loginHelp{padding:3px 5px}}
+/* O botão de retorno ocupa somente o espaço do texto, inclusive no formulário centralizado. */
+.auth-screen .back{align-self:flex-start;width:auto}
+.back:hover{background:transparent}
