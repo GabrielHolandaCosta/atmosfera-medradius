@@ -25,4 +25,5 @@ Dê dois cliques em `Iniciar Atmosfera.bat`. Na primeira execução, informe o l
 
 ### Acesso administrativo, aparência e ajuda
 
-O botão **Administração** fica no cabeçalho desde a página inicial. Entre com a conta de administrador criada na primeira execução para criar usuários e definir seus setores. Usuários comuns não podem entrar na administração. O botão **Preto e branco** alterna a aparência e guarda a preferência no navegador. Em **Ajuda**, escolha **Iniciar guia interativo** para conhecer os principais controles com destaques na tela.
+O botão **Administração** fica no cabeçalho desde a página inicial. Entre com a conta de administrador criada na primeira execução para criar usuários e definir seus setores. Usuários comuns não podem entrar na administração. O botão **Escuro/Claro** alterna o tema e guarda a preferência no navegador. Abra **Ajuda** para conhecer os controles da tela atual, com destaques e navegação por etapas.
+
