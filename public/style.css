@@ -41,3 +41,4 @@ body.dark .chips label{background:#1b3945;border-color:#355663;color:#e0eeef}
 body.dark .chips label:hover{background:#244853;border-color:#68b8ae}
 body.dark .chips label:has(input:checked){background:#194e4a;border-color:#6ad4bd;color:#e8fffa}
 @media(max-width:380px){.chips{grid-template-columns:1fr;max-height:280px}}
+.sector-search-label{font-size:.85rem;color:#486976}.form-row .sector-search{width:100%;padding:10px 12px;border:1px solid #cbdcdb;border-radius:10px;background:#fff;color:#17384a}.sector-search-status{margin:0;min-height:0;font-size:.85rem;color:#667f89}.sector-search-status:empty{display:none}.chips label[hidden]{display:none}body.dark .sector-search-label,body.dark .sector-search-status{color:#b6cdd0}body.dark .form-row .sector-search{background:#203c47;color:#f4ffff;border-color:#466874}
