@@ -19,3 +19,6 @@ body.dark .help-launch,body.dark .theme-toggle{background:#172e3b;border-color:#
 body.dark .error{background:#533333;color:#ffe4df}body.dark .success{background:#20483e;color:#c3f7dc}body.dark .help-item,body.dark .user-row,body.dark footer{border-color:#35515d}
 @media(max-width:600px){nav{gap:4px}.nav-button{font-size:.78rem;padding:8px}.help-launch,.theme-toggle{padding:8px 10px}.tour-panel{right:12px;bottom:12px;max-height:45dvh;padding:16px}.tour-actions{margin-top:12px}}
 @media(prefers-reduced-motion:reduce){.tour-panel{animation:none}.help-highlight{transition:none}}
+/* Mantém a entrada compacta sem impedir a rolagem em telas pequenas. */
+.auth-screen{max-width:560px;padding-top:28px;padding-bottom:42px}.auth-screen .back{margin-bottom:18px}.auth-screen .box{padding:26px 30px}.auth-screen .page-title{font-size:clamp(1.65rem,2.5vw,2.1rem);line-height:1.14;margin:8px 0}.auth-screen .form-row{margin:14px 0}.auth-screen .form-row input{padding:11px 13px}.auth-screen .muted{line-height:1.45}.auth-screen .primary{padding:12px 20px}.auth-screen #loginHelp{padding:5px}
+@media(max-width:600px){.auth-screen{padding-top:22px;padding-bottom:32px}.auth-screen .box{padding:22px}.auth-screen .page-title{font-size:1.7rem}}
