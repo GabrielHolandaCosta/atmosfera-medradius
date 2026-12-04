@@ -10,6 +10,7 @@ async function call(path,method='GET',data,c=cookie,extra={}){const r=await fetc
 async function login(username,password){return call('/api/login','POST',{username,password},'')}
 test('fluxos de autenticação, administração e proteção por setor',async()=>{
  base=await new Promise((resolve,reject)=>{let out='';const timer=setTimeout(()=>reject(Error('Servidor não iniciou')),7000);child.stdout.on('data',d=>{out+=d;const m=out.match(/http:\/\/localhost:(\d+)/);if(m){clearTimeout(timer);resolve('http://127.0.0.1:'+m[1])}});child.on('exit',code=>reject(Error('Servidor encerrou: '+code)))});
+ const page=await fetch(base+'/');assert.match(await page.text(), /href="\/favicon\.svg"/);const favicon=await fetch(base+'/favicon.svg');assert.equal(favicon.status,200);assert.match(favicon.headers.get('content-type'),/image\/svg\+xml/);assert.match(await favicon.text(),/<svg/);
  assert.equal((await call('/api/config')).data.configured,true);
  assert.equal((await call('/api/sector?name=TI')).status,401);
  assert.equal((await login('admin','errada')).status,401);
