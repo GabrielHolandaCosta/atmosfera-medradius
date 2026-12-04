@@ -47,6 +47,7 @@ function currentSteps(){
   {title:'Bem-vindo ao Atmosfera',text:'Conheça os principais controles do portal. Use Próximo e Anterior para navegar.',target:'.hero'},
   {title:'Escolha seu setor',text:'Selecione o setor em que você trabalha para acessar suas ferramentas.',target:'[data-sector="TI"]'},
   {title:'Encontre rapidamente',text:'Digite o nome do setor para filtrar a lista. Não é necessário digitar acentos.',target:'#search'},
+  {title:'Ramais MedRadius',text:'Consulte o diretório de ramais a qualquer momento por este botão. O site abre em uma nova aba.',target:'#ramaisLink'},
   {title:'Administração de acessos',text:'O administrador entra por aqui para criar usuários, definir senhas e liberar setores.',target:'#adminBtn'},
   {title:'Tema claro ou escuro',text:'Use este botão para alternar o tema. Sua escolha fica salva neste navegador.',target:'#themeBtn'},
   {title:'Tudo pronto!',text:'Quando precisar, abra Ajuda para rever o guia.',target:'#helpBtn'}

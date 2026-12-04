@@ -42,3 +42,9 @@ body.dark .chips label:hover{background:#244853;border-color:#68b8ae}
 body.dark .chips label:has(input:checked){background:#194e4a;border-color:#6ad4bd;color:#e8fffa}
 @media(max-width:380px){.chips{grid-template-columns:1fr;max-height:280px}}
 .sector-search-label{font-size:.85rem;color:#486976}.form-row .sector-search{width:100%;padding:10px 12px;border:1px solid #cbdcdb;border-radius:10px;background:#fff;color:#17384a}.sector-search-status{margin:0;min-height:0;font-size:.85rem;color:#667f89}.sector-search-status:empty{display:none}.chips label[hidden]{display:none}body.dark .sector-search-label,body.dark .sector-search-status{color:#b6cdd0}body.dark .form-row .sector-search{background:#203c47;color:#f4ffff;border-color:#466874}
+/* Atalho visível para o diretório de ramais em todas as telas. */
+.ramais-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;border:1px solid #087e73;border-radius:999px;padding:10px 15px;background:#087f73;color:#fff;text-decoration:none;font-size:.88rem;font-weight:750;line-height:1.2;white-space:nowrap;box-shadow:0 4px 12px #087f7329;transition:background .2s,transform .2s}
+.ramais-link:hover{background:#07685f;transform:translateY(-1px)}.ramais-link svg{width:17px;height:17px;flex:none}
+body.dark .ramais-link{background:#4ac2af;color:#092e32;border-color:#6ad2c1;box-shadow:none}body.dark .ramais-link:hover{background:#7bdaca}
+@media(max-width:850px){.header-inner{height:auto;min-height:75px;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}nav{margin-left:auto;flex-wrap:wrap;justify-content:flex-end;align-items:center}}
+@media(max-width:600px){.ramais-link{padding:9px 12px;font-size:.8rem}}
