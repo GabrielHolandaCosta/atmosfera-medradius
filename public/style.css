@@ -48,3 +48,5 @@ body.dark .chips label:has(input:checked){background:#194e4a;border-color:#6ad4b
 body.dark .ramais-link{background:#4ac2af;color:#092e32;border-color:#6ad2c1;box-shadow:none}body.dark .ramais-link:hover{background:#7bdaca}
 @media(max-width:850px){.header-inner{height:auto;min-height:75px;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}nav{margin-left:auto;flex-wrap:wrap;justify-content:flex-end;align-items:center}}
 @media(max-width:600px){.ramais-link{padding:9px 12px;font-size:.8rem}}
+/* Os símbolos são vetoriais e acompanham as cores dos temas. */
+.card .icon svg{width:25px;height:25px;display:block}
